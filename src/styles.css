@@ -190,3 +190,7 @@
 @utility drop-shadow-coupon {
   filter: drop-shadow(0 18px 26px var(--brand-glow));
 }
+
+#lovable-badge {
+  display: none !important;
+}
