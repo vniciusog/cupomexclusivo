@@ -3,8 +3,8 @@ import { useState } from "react";
 import { Check, X } from "lucide-react";
 import couponAsset from "@/assets/cupom-80-off.png.asset.json";
 
-// Substituir pelo link de destino assim que informado
-const DESTINATION_URL = "";
+// Link de destino da oferta
+const DESTINATION_URL = "https://ventiladorshop.lovable.app";
 
 export const Route = createFileRoute("/")({
   head: () => ({
