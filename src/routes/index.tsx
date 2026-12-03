@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Check, X } from "lucide-react";
-import couponAsset from "@/assets/cupom-80-off.png.asset.json";
+import couponAsset from "@/assets/cupom-off.png.asset.json";
 
 // Link de destino da oferta
 const DESTINATION_URL = "https://ventiladorshop.lovable.app";
@@ -9,15 +9,15 @@ const DESTINATION_URL = "https://ventiladorshop.lovable.app";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Cupom 80% OFF — Resgatar Desconto" },
+      { title: "Cupom de desconto — Resgatar agora" },
       {
         name: "description",
-        content: "Seu cupom exclusivo de 80% OFF está liberado. Resgate agora.",
+        content: "Seu cupom exclusivo está liberado. Resgate agora.",
       },
-      { property: "og:title", content: "Cupom 80% OFF — Resgatar Desconto" },
+      { property: "og:title", content: "Cupom de desconto — Resgatar agora" },
       {
         property: "og:description",
-        content: "Seu cupom exclusivo de 80% OFF está liberado. Resgate agora.",
+        content: "Seu cupom exclusivo está liberado. Resgate agora.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -40,7 +40,7 @@ function Index() {
   return (
     <main className="flex min-h-[100dvh] items-center justify-center bg-background px-4 py-6">
       <section
-        aria-label="Cupom de 80% OFF"
+        aria-label="Cupom de desconto"
         className="relative flex w-full max-w-[400px] flex-col items-center overflow-hidden rounded-[2rem] border border-border bg-card px-6 pt-14 pb-8 text-center shadow-lg"
       >
         <button
@@ -59,7 +59,7 @@ function Index() {
         <div className="relative mt-5 flex w-full items-center justify-center rounded-3xl bg-surface-tint px-4 py-7">
           <img
             src={couponAsset.url}
-            alt="Cupom 80% OFF"
+            alt="Cupom OFF"
             className="animate-coupon-float drop-shadow-coupon w-full max-w-[270px] select-none object-contain"
           />
         </div>
@@ -86,7 +86,7 @@ function Index() {
         ) : (
           <div className="mt-7 w-full">
             <h1 className="font-display text-3xl leading-tight font-extrabold tracking-tight text-foreground">
-              Garanta seu cupom de 80% OFF
+              Garanta seu cupom de desconto
             </h1>
             <p className="mt-2.5 text-base text-muted-foreground">
               Toque no botão abaixo para resgatar seu desconto agora.
@@ -96,7 +96,7 @@ function Index() {
               onClick={handleGoToOffer}
               className="shadow-cta mt-7 inline-flex h-14 w-full cursor-pointer items-center justify-center rounded-2xl bg-primary px-6 font-display text-lg font-extrabold tracking-tight text-primary-foreground transition-transform hover:brightness-105 active:scale-[0.98]"
             >
-              Resgatar cupom
+              Resgatar agora
             </button>
           </div>
         )}
