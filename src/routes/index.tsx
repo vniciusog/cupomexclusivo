@@ -7,6 +7,9 @@ import couponAsset from "@/assets/cupom-off-glow2.png.asset.json";
 const DESTINATION_URL = "https://ventiladorshop.lovable.app";
 
 export const Route = createFileRoute("/")({
+  // Keep this small, single-screen page in the initial bundle so hydration
+  // does not depend on fetching a second route module.
+  codeSplitGroupings: [],
   head: () => ({
     meta: [
       { title: "Cupom de desconto — Resgatar agora" },

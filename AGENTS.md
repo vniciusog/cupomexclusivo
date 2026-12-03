@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the single-screen coupon route in the initial client bundle with `codeSplitGroupings: []` so hydration does not depend on a separate lazy route-module request.
