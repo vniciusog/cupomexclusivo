@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Check, X } from "lucide-react";
-import couponAsset from "@/assets/cupom-off.png.asset.json";
+import couponAsset from "@/assets/cupom-off-glow2.png.asset.json";
 
 // Link de destino da oferta
 const DESTINATION_URL = "https://ventiladorshop.lovable.app";
@@ -60,7 +60,7 @@ function Index() {
           <img
             src={couponAsset.url}
             alt="Cupom OFF"
-            className="animate-coupon-float drop-shadow-coupon w-full max-w-[270px] select-none object-contain"
+            className="animate-coupon-float w-full max-w-[270px] select-none object-contain"
           />
         </div>
 
